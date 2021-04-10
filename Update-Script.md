@@ -1,4 +1,4 @@
-Below shell script updates the crossref binary (in ~/bin) and man page.
+Below shell script updates the crossref binary on Linux (in ~/bin) and man page.
 
 ```sh
 #!/usr/bin/env sh
@@ -30,7 +30,7 @@ if [ ! -x "${repo}/pandoc-crossref" ]; then
 fi
 ```
 
-Below shell script updates the `pandoc` binary to its latest version that the latest `pandoc-crossref` version is linked to. 
+Below shell script updates the `pandoc` binary (on Linux 64 bit) to its latest version that the latest `pandoc-crossref` version is linked to. 
 
 ```sh
 #!/usr/bin/env bash
